@@ -5,7 +5,7 @@ Welcome to **Veeam for Generals** — A curated repository containing technical 
 ## 📂 Repository Contents
 
 * Contains zero-trust infrastructure hardening manuals and ransomware defense blueprints.
-* [`veeam-hardening-guide.md`]: Comprehensive hardening guide covering Veeam AIO, QNAP secondary repositories, FortiGate firewall rules, and immutable S3 object storage targets.
+* [`Veeam Hardening /Veeam-Hardening-guide.md`]: Comprehensive hardening guide covering Veeam AIO, QNAP secondary repositories, FortiGate firewall rules, and immutable S3 object storage targets.
 
 ## 🚀 Key Highlights
 - **3-2-1-1-0 Compliance**
